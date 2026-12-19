@@ -35,6 +35,10 @@
       {
         "name": "Achieve -9 in 9 Holes",
         "visibility_rules": ["impossible"]
+      },
+      {
+        "name": "Hole in One",
+        "visibility_rules": ["amazing, extras"]
       }
     ],
     "map_locations": [

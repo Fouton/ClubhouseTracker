@@ -1,0 +1,171 @@
+[
+  {
+    "name": "Game Guides",
+    "visibility_rules": ["game_guides"],
+    "sections": [
+      {
+        "name": "Guest Pass Catalogue",
+        "access_rules": [
+          "^$dominoes, ^$fourinarow, ^$president, ^$slotcars"
+        ]
+      },
+      {
+        "name": "Christina's Best in Local Play",
+        "access_rules": [
+          "^$president, ^$lastcard, ^$dominoes, ^$sevens, ^$riichi"
+        ]
+      },
+      {
+        "name": "Ryan's Touch Controls Throwdown",
+        "access_rules": [
+          "^$hockey, ^$renegade, ^$speed, ^$hex, ^$checkers"
+        ]
+      },
+      {
+        "name": "Henrik's Solo Fun",
+        "access_rules": [
+          "^$klondike, ^$spider, ^$mahjong, ^$slidingpuzzle"
+        ]
+      },
+      {
+        "name": "Halim's Worldwide Classics",
+        "access_rules": [
+          "^$mancala, ^$dotsandboxes, ^$fourinarow, ^$hitandblow, ^$hareandhounds"
+        ]
+      },
+      {
+        "name": "Samia's Historical Games",
+        "access_rules": [
+          "^$backgammon, ^$ninemensmorris, ^$chess, ^$shogi, ^$mancala"
+        ]
+      },
+      {
+        "name": "Rita's Recommendation",
+        "access_rules": [
+          "^$matching"
+        ]
+      },
+      {
+        "name": "Aida's One System, Multiple Players",
+        "access_rules": [
+          "^$ludo, ^$chinesecheckers, ^$blackjack"
+        ]
+      },
+      {
+        "name": "Shivam's High Score Challenges",
+        "access_rules": [
+          "^$darts, ^$bowling, ^$slotcars, ^$slidingpuzzle, ^$soccer"
+        ]
+      },
+      {
+        "name": "Olivia's Card Games Galore",
+        "access_rules": [
+          "^$president, ^$speed, ^$lastcard, ^$matching, ^$sevens"
+        ]
+      },
+      {
+        "name": "Mei Ling's Games That Never Get Old",
+        "access_rules": [
+          "^$shogi, ^$minishogi, ^$riichi, ^$chess"
+        ]
+      },
+      {
+        "name": "Yun's Action Games",
+        "access_rules": [
+          "^$tennis, ^$hockey, ^$sixballpuzzle, ^$speed, ^$shootinggallery"
+        ]
+      },
+      {
+        "name": "Shikibu's Nintendo History",
+        "access_rules": [
+          "^$hanafuda, ^$gomoku, ^$president, ^$shogi, ^$riichi"
+        ]
+      },
+      {
+        "name": "Nicholas's Play on the Go",
+        "access_rules": [
+          "^$fishing, ^$golf, ^$renegade, ^$chinesecheckers, ^$yacht"
+        ]
+      },
+      {
+        "name": "Naomi's Challenge",
+        "access_rules": [
+          "^$hanafuda"
+        ]
+      },
+      {
+        "name": "Russell's Recommendation",
+        "access_rules": [
+          "^$sevens"
+        ]
+      },
+      {
+        "name": "Edward's Toy Competitions",
+        "access_rules": [
+          "^$battletanks, ^$slotcars, ^$fishing, ^$baseball, ^$shootinggallery"
+        ]
+      },
+      {
+        "name": "Keneisha's Social Games",
+        "access_rules": [
+          "^$holdem, ^$blackjack, ^$darts, ^$billiards, ^$chess"
+        ]
+      },
+      {
+        "name": "Sofia's In-Flight Companions",
+        "access_rules": [
+          "^$yacht, ^$ninemensmorris, ^$chess, ^$backgammon, ^$ludo"
+        ]
+      },
+      {
+        "name": "Daniel's Test Your Luck",
+        "access_rules": [
+          "^$spider, ^$blackjack, ^$war, ^$pigstail, ^$takoyaki"
+        ]
+      },
+      {
+        "name": "Tyrone's The Four Great Games",
+        "access_rules": [
+          "^$chess, ^$backgammon, ^$dominoes, ^$blackjack"
+        ]
+      },
+      {
+        "name": "Ricardo's For the Sports Fans",
+        "access_rules": [
+          "^$soccer, ^$boxing, ^$baseball, ^$curling, ^$bowling"
+        ]
+      },
+      {
+        "name": "Naomi's Present",
+        "access_rules": [
+          "^$hanafuda"
+        ]
+      },
+      {
+        "name": "Russell's Present",
+        "access_rules": [
+          "^$russells_card_games"
+        ]
+      },
+      {
+        "name": "Rita's Present",
+        "access_rules": [
+          "^$matching"
+        ]
+      },
+      {
+        "name": "Albert's Reward",
+        "access_rules": [
+          "^$all_games"
+        ]
+      }
+    ],
+    "map_locations": [
+      {
+      "map": "board",
+		  "x": 250,
+      "y": 160
+      }
+    ]
+  }
+]

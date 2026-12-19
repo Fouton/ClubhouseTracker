@@ -25,6 +25,30 @@
         "visibility_rules": [
           "impossible"
         ]
+      },
+      {
+        "name": "5000g in Unlimited Minutes",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "10000g in Unlimited Minutes",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "15000g in Unlimited Minutes",
+        "visibility_rules": [
+          "amazing, extras"
+        ]
+      },
+      {
+        "name": "20000g in Unlimited Minutes",
+        "visibility_rules": [
+          "impossible, extras"
+        ]
       }
     ],
     "map_locations": [

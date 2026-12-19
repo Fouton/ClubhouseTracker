@@ -25,6 +25,18 @@
         "visibility_rules": [
           "impossible"
         ]
+      },
+      {
+        "name": "Jump Twice in a Row",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "Jump Thrice in a Row",
+        "visibility_rules": [
+          "amazing, extras"
+        ]
       }
     ],
     "map_locations": [

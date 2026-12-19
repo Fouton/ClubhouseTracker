@@ -1,6 +1,7 @@
 [
   {
     "name": "Piano",
+    "visibility_rules": "piano_checks",
     "access_rules": [
       "^$piano"
     ],

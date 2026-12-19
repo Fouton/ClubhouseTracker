@@ -25,6 +25,12 @@
         "visibility_rules": [
           "impossible"
         ]
+      },
+      {
+        "name": "Get a KO",
+        "visibility_rules": [
+          "amazing, extras"
+        ]
       }
     ],
     "map_locations": [

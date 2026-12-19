@@ -54,7 +54,7 @@
     "map_locations": [
       {
       "map": "board",
-		  "x": 250,
+		  "x": 75,
       "y": 160
       }
     ]

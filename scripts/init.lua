@@ -61,6 +61,7 @@ Tracker:AddLocations("locations/games/50-klondikesolitaire.json")
 Tracker:AddLocations("locations/games/51-spidersolitaire.json")
 Tracker:AddLocations("locations/games/52-piano.json")
 Tracker:AddLocations("locations/games/categories.json")
+Tracker:AddLocations("locations/games/game-guides.json")
 
 Tracker:AddLayouts("layouts/items.json")
 Tracker:AddLayouts("layouts/tracker.json")

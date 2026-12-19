@@ -10,6 +10,42 @@
       },
       {
         "name": "Win vs CPU"
+      },
+      {
+        "name": "1 Piece in Goal",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "2 Pieces in Goal",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "3 Pieces in Goal",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "4 Pieces in Goal",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "Jump Over an Opponent's Piece",
+        "visibility_rules": [
+          "extras"
+        ]
+      },
+      {
+        "name": "Send an Opponent's Piece to Start",
+        "visibility_rules": [
+          "amazing, extras"
+        ]
       }
     ],
     "map_locations": [

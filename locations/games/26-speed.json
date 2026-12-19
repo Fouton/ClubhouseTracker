@@ -25,6 +25,12 @@
         "visibility_rules": [
           "impossible"
         ]
+      },
+      {
+        "name": "Win by 3 or More",
+        "visibility_rules": [
+          "amazing, extras"
+        ]
       }
     ],
     "map_locations": [

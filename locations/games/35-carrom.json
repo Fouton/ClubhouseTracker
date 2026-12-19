@@ -25,6 +25,12 @@
         "visibility_rules": [
           "impossible"
         ]
+      },
+      {
+        "name": "Pocket and Cover Queen",
+        "visibility_rules": [
+          "extras"
+        ]
       }
     ],
     "map_locations": [

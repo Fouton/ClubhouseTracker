@@ -24,6 +24,12 @@
     "codes": "extras"
   },
   {
+    "name": "Game Guides",
+    "type": "toggle",
+    "img": "images/settings/GameGuide.png",
+    "codes": "game_guides"
+  },
+  {
     "name": "Piano Checks",
     "type": "toggle",
     "img": "images/settings/piano.png",
@@ -31,9 +37,38 @@
   },
   {
     "name": "Gate Categories",
-    "type": "toggle",
-    "img": "images/settings/gate.png",
-    "codes": "gate_categories"
+    "type": "progressive",
+    "allow_disabled": false,
+    "codes": "gate_categories",
+    "stages": [
+      {
+        "name": "Gate Off", 
+        "img": "images/settings/gate.png",
+        "img_mods": "@disabled",
+        "codes": "gating_off",
+        "inherit_codes": false
+      },
+      {
+        "name": "Gate: Minor", 
+        "img": "images/settings/gate.png",
+        "img_mods": "overlay|images/settings/minor_low.png",
+        "codes": "gating_minor",
+        "inherit_codes": false
+      },
+      {
+        "name": "Gate: Major", 
+        "img": "images/settings/gate.png",
+        "img_mods": "overlay|images/settings/major_low.png",
+        "codes": "gating_major",
+        "inherit_codes": false
+      },
+      {
+        "name": "Gate All", 
+        "img": "images/settings/gate.png",
+        "codes": "gating_all",
+        "inherit_codes": false
+      }
+    ]
   },
   {
     "name": "Beat Games",
